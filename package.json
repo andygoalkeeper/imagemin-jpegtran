@@ -43,7 +43,7 @@
   "dependencies": {
     "exec-buffer": "^3.0.0",
     "is-jpg": "^2.0.0",
-    "jpegtran-bin": "https://github.com/andygoalkeeper/jpegtran-bin#11dc8c09a025b6b2e43931369ee06f7ed7ac3bf4"
+    "jpegtran-bin": "https://github.com/andygoalkeeper/jpegtran-bin#3c39bd4401bb53d170b707d0fd0f825cb04a2b60"
   },
   "devDependencies": {
     "ava": "*",
